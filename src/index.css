@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body {
+  background: var(--tg-theme-secondary-bg-color, white);
+  padding: 0;
+  margin: 0;
+  @apply max-w-lg mx-auto;
+}
+
+.linked-line {
+  border-bottom: 2px solid var(--color-gray);
+  border-bottom-left-radius: 10px;
+  border-left: 2px solid var(--color-gray);
+  height: 40px;
+  left: calc(50% - 1px);
+  opacity: .5;
+  position: absolute;
+  top: 0;
+  width: 16px;
+}
+
+.cell-no-hover:hover {
+  background-color: transparent !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.cell-no-focus:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+.cell-no-interaction {
+  pointer-events: none;
+}
+
+.cell-no-interaction:hover,
+.cell-no-interaction:focus,
+.cell-no-interaction:active {
+  background-color: transparent !important;
+  transform: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
